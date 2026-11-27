@@ -68,38 +68,30 @@ entitlements:
     - productos
     - inventario
     - reportes
+    - analitica
     - promos
+    - ia
     - turnos
+    - finanzas
+    - proveedores
     - usuarios
   verticalModule: "bar"
   plan:
-    key: "esencial"
-    label: "Esencial"
-    summary: "Para vender y llevar la caja completa"
+    key: "negocio"
+    label: "Negocio"
+    summary: "Para el negocio que compra, promociona y mide"
     brandAddon: false
     functions:
+      - compras
+      - reposicion
       - promociones
+      - finanzas
+      - turnos
+      - lineas_de_negocio
+      - musica
+      - ia_lote
+      - ia_imagenes
     upgrades:
-      compras:
-        plan: "negocio"
-        planLabel: "Negocio"
-        brandAddon: false
-      finanzas:
-        plan: "negocio"
-        planLabel: "Negocio"
-        brandAddon: false
-      ia_imagenes:
-        plan: "negocio"
-        planLabel: "Negocio"
-        brandAddon: false
-      ia_lote:
-        plan: "negocio"
-        planLabel: "Negocio"
-        brandAddon: false
-      lineas_de_negocio:
-        plan: "negocio"
-        planLabel: "Negocio"
-        brandAddon: false
       marca:
         plan: "negocio"
         planLabel: "Negocio"
@@ -113,21 +105,9 @@ entitlements:
         plan: "pro"
         planLabel: "Pro"
         brandAddon: false
-      musica:
-        plan: "negocio"
-        planLabel: "Negocio"
-        brandAddon: false
-      reposicion:
-        plan: "negocio"
-        planLabel: "Negocio"
-        brandAddon: false
-      turnos:
-        plan: "negocio"
-        planLabel: "Negocio"
-        brandAddon: false
-    peopleLimit: 3
-    aiMonthlyUses: 0
-    aiWeeklyImages: 0
+    peopleLimit: 6
+    aiMonthlyUses: 100
+    aiWeeklyImages: 3
 capacity:
   declaredTransactionsPerHour: 1
   tier: "small"
