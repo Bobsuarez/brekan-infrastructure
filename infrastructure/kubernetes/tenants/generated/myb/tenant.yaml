@@ -51,7 +51,7 @@ terminals:
       rangeEnd: 10000
 
 license:
-  status: "trial"
+  status: "active"
   expiresOn: "2026-12-10"
 entitlements:
   contractedSurface: "both"
